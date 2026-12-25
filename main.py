@@ -1,3 +1,5 @@
+"""Copy the bundled JPEG unchanged to /output/entry.png when writable."""
+
 from pathlib import Path
 from shutil import copyfile
 
